@@ -42,6 +42,9 @@ const SHOP = {
   about: "",                     // your real story: who cooks, and since when
   aboutKn: "",                   // the same story in Kannada
 
+  /* Google Search Console code. Keep it here or Google stops trusting the site owner. */
+  googleVerify: "WPiTTiBWMNqFsT3o3FRuqEXmsjanCN896nSL3Zae25I",
+
   /* PHOTOS. Save a square photo in the images folder with exactly this file
      name and it replaces the drawing. Keep each one under 200 KB. */
   photos: {

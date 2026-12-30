@@ -118,7 +118,8 @@ for (const p of pages) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.desc)}">
-<link rel="canonical" href="${url(p.path)}">
+<link rel="canonical" href="${url(p.path)}">${p.path === "/" && SHOP.googleVerify ? `
+<meta name="google-site-verification" content="${esc(SHOP.googleVerify)}">` : ""}
 ${p.alt ? pair.map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${url(h)}">`).join("\n") + "\n" : ""}<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${SHOP.brand}">
