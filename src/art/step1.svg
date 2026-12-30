@@ -1,0 +1,8 @@
+<svg viewBox="0 0 400 400" aria-hidden="true">
+          <use href="#plate"/>
+          <path d="M160 84C160 34 240 34 240 84" fill="none" stroke="#3B1D0F" stroke-width="16" stroke-linecap="round"/>
+          <path d="M146 80H254L284 312H116Z" fill="#C3CCD1"/><path d="M226 80H254L284 312H244Z" fill="#98A4AB"/><path d="M142 80H258V98H140Z" fill="#E9EEF0"/>
+          <g id="holes" stroke="#5E6A71" stroke-width="7" stroke-linecap="round"></g>
+          <g id="pile"><path d="M66 346C84 306 140 296 200 298S320 306 336 346Q200 366 66 346Z" fill="#DB5A0C"/><g data-shreds="200,326,132,26,120,5"></g></g>
+          <g id="grate"><use href="#carrot" transform="translate(178 168) rotate(24) scale(1.35)"/></g>
+        </svg>

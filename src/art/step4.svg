@@ -1,0 +1,5 @@
+<svg viewBox="0 0 400 400" aria-hidden="true">
+          <defs><clipPath id="c-fill"><rect id="fillr" x="0" y="80" width="240" height="210"/></clipPath></defs>
+          <use href="#plate"/><ellipse cx="200" cy="358" rx="120" ry="12" fill="#94B653"/>
+          <g transform="translate(74 48) scale(1.05)"><use href="#jar-glass"/><g clip-path="url(#c-fill)"><use href="#jar-halwa"/></g><g id="lab"><use href="#jar-label"/><path d="M120 190C104 190 100 200 108 208L120 220L132 208C140 200 136 190 120 190Z" fill="#F47A20"/></g><g id="lid"><use href="#jar-lid"/></g></g>
+        </svg>

@@ -1,0 +1,72 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="carrot">
+      <g fill="none" stroke="#6E9B34" stroke-width="9" stroke-linecap="round">
+        <path d="M0-48C-4-68-16-74-25-90M0-48V-100M0-48C4-68 16-74 25-90"/>
+        <path stroke="#8DB04A" stroke-width="7" d="M-13-73-28-72M13-73 28-72M0-80-9-92M0-80 9-92"/>
+      </g>
+      <path d="M-25-42C-27-59 27-59 25-42C22 2 10 48 3 66Q0 72-3 66C-10 48-22 2-25-42Z" fill="#F47A20"/>
+      <path d="M8-53C20-52 26-49 25-42C22 2 10 48 3 66Q1 70 0 69C6 30 14-10 8-53Z" fill="#DB5A0C"/>
+      <path d="M-23-26H-10M-17 4H-7M20-12H9M10 26H3" stroke="#A93B04" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="almond">
+      <path d="M0-25C15-14 18 6 11 17C5 26-5 26-11 17C-18 6-15-14 0-25Z" fill="#B5682F"/>
+      <path d="M0-14V14M-6-4C-8 3-7 9-5 13M6-4C8 3 7 9 5 13" fill="none" stroke="#7F431B" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <g id="flake">
+      <path d="M0-22C13-12 16 5 10 15C5 23-5 23-10 15C-16 5-13-12 0-22Z" fill="#FFF0D9" stroke="#B5682F" stroke-width="3"/>
+    </g>
+    <g id="pista">
+      <path d="M0-21C19-17 22 11 0 21C-22 11-19-17 0-21Z" fill="#EBD5AC"/>
+      <path d="M0-21C19-17 22 11 0 21C8 9 8-9 0-21Z" fill="#D2B47F"/>
+      <path d="M0-19C10-10 10 9 0 18C-8 9-8-10 0-19Z" fill="#7FA63A"/>
+      <path d="M0-19C4-10 4 9 0 18C-8 9-8-10 0-19Z" fill="#A3C75A"/>
+    </g>
+    <g id="sliver"><rect x="-13" y="-5" width="26" height="10" rx="5" fill="#A3C75A"/><rect x="-13" y="1" width="26" height="4" rx="2" fill="#6E9B34"/></g>
+    <g id="spoon">
+      <path d="M-60-6C0-9 90-11 138-12Q152-11 152 0T138 12C90 11 0 9-60 6Z" fill="#B4BEC4"/>
+      <path d="M-60-6C0-9 90-11 138-12Q152-11 152-2C90-4 0-3-60-1Z" fill="#E9EEF0"/>
+      <ellipse cx="-96" rx="48" ry="29" fill="#8F9BA2"/>
+      <ellipse cx="-97" cy="-3" rx="46" ry="26" fill="#D3DADD"/>
+      <ellipse cx="-95" cy="1" rx="35" ry="18" fill="#A9B4BA"/>
+      <path d="M-124-3C-116-16-92-18-78-13" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <clipPath id="c-jar"><rect x="34" y="82" width="172" height="196" rx="27"/></clipPath>
+    <g id="jar-glass">
+      <rect x="50" y="48" width="140" height="30" fill="#F2DCC9"/>
+      <rect x="22" y="64" width="196" height="226" rx="38" fill="#FFF3E6"/>
+      <rect x="22" y="64" width="196" height="226" rx="38" fill="none" stroke="#EBCDB4" stroke-width="5"/>
+    </g>
+    <g id="jar-halwa">
+      <rect x="34" y="82" width="172" height="196" rx="27" fill="#DB5A0C"/>
+      <g data-shreds="120,180,92,104,190,3,box" clip-path="url(#c-jar)"></g>
+      <use href="#flake" transform="translate(74 112) rotate(40) scale(.8)"/><use href="#sliver" transform="translate(124 104) rotate(-20)"/>
+      <use href="#flake" transform="translate(168 118) rotate(-50) scale(.75)"/><use href="#sliver" transform="translate(76 260) rotate(24)"/>
+      <use href="#flake" transform="translate(140 260) rotate(80) scale(.7)"/>
+    </g>
+    <g id="jar-label">
+      <rect x="22" y="138" width="196" height="102" fill="#fff"/>
+      <rect x="22" y="138" width="196" height="9" fill="#B9D27C"/><rect x="22" y="231" width="196" height="9" fill="#B9D27C"/>
+      <text x="120" y="178" text-anchor="middle" font-size="25" font-weight="800" fill="#3B1D0F">Gajar ka halwa</text>
+    </g>
+    <g id="jar-lid">
+      <rect x="38" y="6" width="164" height="48" rx="13" fill="#3B1D0F"/>
+      <rect x="38" y="6" width="164" height="16" rx="8" fill="#6B3A22"/>
+      <path d="M62 30V44M82 30V44M102 30V44M122 30V44M142 30V44M162 30V44M180 30V44" stroke="#6B3A22" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="jar"><use href="#jar-glass"/><use href="#jar-halwa"/><use href="#jar-label"/><path d="M50 104V124" stroke="#FFD9BC" stroke-width="7" stroke-linecap="round"/><use href="#jar-lid"/></g>
+
+    <g id="kadhai-back">
+      <path d="M72 236C36 226 34 262 78 264M328 236C364 226 366 262 322 264" fill="none" stroke="#2A1A14" stroke-width="12" stroke-linecap="round"/>
+      <ellipse cx="200" cy="232" rx="134" ry="34" fill="#2A1A14"/>
+    </g>
+    <g id="kadhai-front">
+      <path d="M66 232A134 34 0 0 0 334 232C330 302 274 334 200 334S70 302 66 232Z" fill="#54382C"/>
+      <path d="M66 232A134 34 0 0 0 334 232L333 243A134 34 0 0 1 67 243Z" fill="#8A6250"/>
+      <path d="M92 278C104 298 122 308 140 314" fill="none" stroke="#8A6250" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <clipPath id="c-kad"><path d="M40-60H360V232H334A134 34 0 0 1 66 232H40Z"/></clipPath>
+    <g id="plate"><circle cx="200" cy="200" r="196" fill="#E3EFC6"/><circle cx="200" cy="200" r="172" fill="none" stroke="#B9D27C" stroke-width="7"/></g>
+  </defs>
+</svg>

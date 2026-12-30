@@ -1,0 +1,34 @@
+<svg viewBox="0 0 640 560" role="img" aria-label="A green bowl heaped with gajar ka halwa, almonds and pistachios, with a steel spoon">
+      <defs>
+        <clipPath id="c-in"><path d="M-400-1600H1040V206H576A256 64 0 0 1 64 206H-400Z"/></clipPath>
+        <clipPath id="c-mound"><path id="moundp" d="M82 214C96 150 170 128 214 96C256 62 372 56 420 98C462 130 546 152 558 214A240 54 0 0 1 82 214Z"/></clipPath>
+      </defs>
+      <ellipse cx="330" cy="452" rx="220" ry="26" fill="#C95A0C"/>
+      <g class="steam"><path d="M236 40C214 8 258-14 236-50"/><path d="M322 18C298-18 346-42 322-82"/><path d="M408 42C386 10 430-12 408-48"/></g>
+      <ellipse cx="320" cy="206" rx="268" ry="72" fill="#8DB04A"/><ellipse cx="320" cy="208" rx="250" ry="60" fill="#54702A"/>
+      <g clip-path="url(#c-in)">
+        <g id="fall"></g>
+        <g id="mound">
+          <path d="M82 214C96 150 170 128 214 96C256 62 372 56 420 98C462 130 546 152 558 214A240 54 0 0 1 82 214Z" fill="#DB5A0C"/>
+          <g data-shreds="320,170,245,112,420,11,box" clip-path="url(#c-mound)"></g>
+        </g>
+        <g id="garnish">
+          <g><use href="#flake" transform="translate(262 112) rotate(-60) scale(1.15)"/></g>
+          <g><use href="#pista" transform="translate(330 88) rotate(20) scale(1.15)"/></g>
+          <g><use href="#almond" transform="translate(394 124) rotate(58) scale(1.2)"/></g>
+          <g><use href="#sliver" transform="translate(300 146) rotate(-24) scale(1.2)"/></g>
+          <g><use href="#flake" transform="translate(452 172) rotate(24) scale(1.15)"/></g>
+          <g><use href="#almond" transform="translate(188 158) rotate(-42) scale(1.2)"/></g>
+          <g><use href="#pista" transform="translate(238 192) rotate(74) scale(1.1)"/></g>
+          <g><use href="#sliver" transform="translate(388 194) rotate(18) scale(1.2)"/></g>
+          <g><use href="#flake" transform="translate(338 214) rotate(84) scale(1.15)"/></g>
+          <g><use href="#sliver" transform="translate(148 206) rotate(36) scale(1.1)"/></g>
+          <g><use href="#pista" transform="translate(500 212) rotate(-30)"/></g>
+        </g>
+      </g>
+      <path d="M52 206A268 72 0 0 0 588 206C584 330 510 438 404 452Q320 462 236 452C130 438 56 330 52 206Z" fill="#B9D27C"/>
+      <path d="M588 206C584 330 510 438 404 452Q360 458 320 458C450 420 520 340 540 247C570 235 588 221 588 206Z" fill="#94B653"/>
+      <path d="M52 206A268 72 0 0 0 588 206L586 226A268 72 0 0 1 54 226Z" fill="#DCEBB4"/>
+      <path d="M100 290C116 340 146 376 184 398" fill="none" stroke="#E9F4CE" stroke-width="13" stroke-linecap="round"/>
+      <use href="#spoon" transform="translate(330 506) rotate(-5) scale(1.35)"/>
+    </svg>
