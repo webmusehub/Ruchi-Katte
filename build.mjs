@@ -165,6 +165,7 @@ ${pages.map(p => `<url><loc>${url(p.path)}</loc><lastmod>${changed}</lastmod>${p
 const bots = ["Googlebot", "Google-Extended", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Applebot"];
 fs.writeFileSync("dist/robots.txt", `User-agent: *\nAllow: /\n\n${bots.map(b => "User-agent: " + b).join("\n")}\nAllow: /\n\nSitemap: ${site}/sitemap.xml\n`);
 fs.writeFileSync("dist/favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M8 11c0-5 16-5 16 0-1 8-5 15-8 19-3-4-7-11-8-19z" fill="#F47A20"/><path d="M16 9V2M15 9l-5-6M17 9l5-6" stroke="#6E9B34" stroke-width="3" stroke-linecap="round"/></svg>`);
+if (SHOP.indexNow) fs.writeFileSync(`dist/${SHOP.indexNow}.txt`, SHOP.indexNow);
 fs.copyFileSync("share.png", "dist/share.png");
 for (const p of Object.values(PHOTOS)) fs.copyFileSync("images/" + p.file, "dist/images/" + p.file);
 console.log(`Built ${pages.length} pages for ${site}, ${Object.keys(PHOTOS).length} photos`);

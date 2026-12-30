@@ -79,10 +79,11 @@ ${SHOP.about ? `<section class="sec" style="padding-top:80px;padding-bottom:0" i
   <div class="list">
     ${qa([
       ["Where can I buy gajar ka halwa in Hubli-Dharwad?", "You can buy homemade gajar ka halwa from Ruchi Katte. We cook it after you order and deliver in Dharwad, and in Hubballi up to Vidyanagar BRTS. Pick a size on this page and send the order on WhatsApp."],
+      ["Do you make other homemade sweets in Hubli-Dharwad?", 'Not yet. Gajar ka halwa, also called gajar halwa or carrot halwa, is the one sweet we sell, and we cook it after you order. For a party or an office, see <a href="/bulk-orders">bulk sweet orders up to 5kg</a>.'],
       ["What is the price of 1kg gajar ka halwa?", `1kg of gajar ka halwa costs ${rs(p1000)} at Ruchi Katte. A 500g jar is ${rs(p500)} and a 250g jar is ${rs(p250)}. Delivery is extra, and we confirm the charge for your area on WhatsApp.`],
       ["Is it homemade?", 'Yes. We make it at home with fresh carrots, milk, ghee, sugar, almonds and pistachios, and we start cooking after you order. <a href="/gajar-ka-halwa">Read how we make it</a>.'],
       ["How long does it stay fresh?", "It stays fresh for 2 days at room temperature, or 3 to 4 days in the fridge. Put it in the fridge if you won’t finish it in 2 days."],
-      ["Do you deliver to Hubli?", `Yes, we deliver in Hubballi up to Vidyanagar BRTS stop, from 9 AM to 6 PM. That covers ${hubNames}. We do not deliver beyond Vidyanagar yet. <a href="/delivery-areas">See delivery areas</a>.`],
+      ["Do you deliver to Hubli?", `Yes, we deliver in Hubballi up to Vidyanagar BRTS stop, from 9 AM to 6 PM. That covers ${hubNames}. We do not deliver beyond Vidyanagar yet. <a href="/delivery-areas">See home delivery areas</a>.`],
       ["Can I order for a function?", 'Yes, up to 5kg in one order, for birthdays, weddings, offices and other functions. Send us the date, time and area on WhatsApp. <a href="/bulk-orders">See bulk orders</a>.'],
       ["How do I order?", "Add a jar to your cart, fill in your name, mobile number, area and address, then tap “Order on WhatsApp”. WhatsApp opens with your order already typed. Press send and we’ll reply there."],
       ["How do I pay?", "By UPI or cash."],
